@@ -1,0 +1,85 @@
+# Copia ciega de las imagenes 14 (A), 20 (B) y 23 (C), pasada a los signos de la tabla por analisis/convertir_lector.py. No se corrige.
+14.m1 w? b / i' u, q / r . A g j
+14.m2 c b / c, L' n o s W g D,
+14.m3 N? / M, m, q w, / R
+14.m4 M . j / DUC q
+14.m5 .? / A t b q / c . s z
+14.m6 DUC q
+14.01 L 6 D, / y, / H' / c, c' R / g / c 6 N / g j / 3' u b? / c, a' i' N / D' / N c b / 3 . m . s u, / g D . m 6 / L 6 y: / i 6 c, N 6 q
+14.02 y' / a, R / i 6 R D, / H' / y, / R / i 6 N / s 6? / R / M, V:? / g y o / g y . s N w b?
+14.03 L b? D, / y, / u' / M, m, q w, / R / PARA:? T? b 3, / s A? / g / c 6 N / L o 7 q / c, r' R 3' e' j / w' N / i 6 x b / y' a, N 6 q
+14.04 L 6 D, / y, / L, / H' / c, c' R / i 6 / R D, / s q w' / g R M' c' / w, m, N 6 q / S? N w, N c . c b / D, / m 6 3, / A m'
+14.05 g r'
+14.06 PARA / M' w' / L 6 w' e,? / r' M' q / 7 / 3 . q w o g u: / u . A q / c, / r . N D, N w' / 7 / D' t b / u, L . n . A y 6 q
+14.07 c b / N . m,? . c 6 q / 7 / # N r . q x 6 q / D, / i' X N / g / e N,? c . g q / i 6 R / M' N c' .? c b / c, VM / y,
+14.08 u' N / M, m, q w, R / c b? q / M . j / DUC q / i 6 x b? / M' q / A / M, m 6 q
+14.09 PARA / i' X / n, / c, A / 7 / c b? u, q / 7 / A t' q / i, A? y 6 m' q / D, / i 6 R / M' N c' c b / c, VM / i' X N
+14.10 g / e N c . g q / 7 / y, / L, q / M' N c' / c' R? y b / x b / W A / c 6 q / M . j / DUC q
+14.11 c, / L' q / g 3, u . g q / c, / L 6 q / r . s N w b / 7 / r . N D, N w' / N: i? / M . j / i, y 6 q / D, / y 6 N 3,
+14.12 m . c 6 q / 7 / x 6 q / w' q c, / M' / s q t: t, q / 7 / g r' / W s w 6 q / N 6 N w' u' N / t, q x o
+14.13 s N w 6 q / D . m . s N w' q / M . j / M' u' 3, / c . q
+14.14 D, / N b / N w' / w 6 c b / r . N D, N w' / 7 / D' t b / x o s N w 6 q / m 6 3, / r . s N w 6 q / c 6 q
+14.15 N? . j / r . N: D: / s N w b / 7 / A C, N w' / 7 / m o s 3, / M' u' 3, / c . q / c, / L 6 q / D' L, q / y, / c, q
+14.16 x o s N w' N / U N / x o s N w b / m 6 3, N w' / 7 / c 6 q / M . j / t, o . s N w' q / 7 / D' w b / R? o,
+14.17 M' u' 3, / c . q / D, / y b / B u' N / c, / L' i' R w . c' / D, / w 6 M' u 6 N / c, / L 6? q / c, / i 6 y . a 6 q
+14.18 D, / s q / L' / T . M, u' / c, q w' / u, L' r . A N / x? 6 N b / y, / x 6 N w . / s m, / s N / A t' u,
+14.19 L' r . A N / D, / s N a . g u 6 M'? / g i' R w, / c, / L 6 D, / n' q w' / u 6 N / c, V A q / g X
+14.20 D, / D, c' N / D, / y, / u' N / M, m, q w, / R / PARA / w 6 c' q / L' q / x 6? y' q / y o y b / c . C' q / r . N
+14.21 D, N w' / 7 / t, q / x o s N w 6 q / A C b / r . s N w 6 q / 7 / m o s 3, / M . j / A C b / r . s N w b?
+14.22 q / 7 / y, w, N w' / 7 / r . N x b / M' u' 3, / c . q / i 6 x 6 M' q / R M, m 6 q / L 6 q / D' L, q / 6:
+14.23 S o s / g / i 6 R c' c b / s m: j / x b N y, / c b / c, / L' / H' o . s N c' / D, / L 6 q / c a q / e? o s o, q
+14.24 7 / A S . r . g L, q / L 6 q / i? o c . s y, N / w b / M' R / c, / L 6 D, / 3 . s m, / PARA VM / s N / L' q
+14.25 r . N x b / m' A q / D, / H' N / g / i 6 R w' c b / g / i 6 R w o n' j / 7 / s N / A t' / m' A / D, / g
+14.26 i 6 R w b / T . M, u b? / g y' N / L o r' R / 7 / c, / L 6 D, / y, / PARA 3 . s u, / c, / L' / A t' / m' A
+14.27 D, / c . A / g j / t' 3, q / s N / t: t, / w' u . S' / 7 / a, n, j / D, / y 6 N / c, j g R M' c' / c, W? . s
+14.28 W g / S . R? M, / D, / t o Q b / g y o r' R / n 6 / x 6 q / M, / u 6 r u . n o s z / s' R N: s' N / 7
+14.29 D, / w o 3 . s,? y, / N / a o s m' / x o s N w' / 7 / u' o b N / c, / w 6 c b / 7 / y . / y b B u' y,
+20.01 c, / n' q i' R / u' N 6 q / PARA / c 6 N / g L 6 N / y b / c, N 6 N w, / M' / x 6? b / R / y, w, / r . s N
+20.02 w 6 q / 7 / t, e N w' / 7 / D' t b
+20.03 c, / y, / a' q w . g N / y o g u, z / PARA / s j / u' r . A m, u' 6 / i, r u 6 / 3' m, n' q / PARA / A
+20.04 B u' q / i . g q / s N A u 6 / t, o . s N w 6 q / 7 / A C, N w' / 7 / m o s 3,
+20.05 c, j / c . C b / PARA / s j / u' r . A' m, u 6 / i, r u 6? / a, m, n' q / PARA / x o N? / L? . R s j g m .
+20.06 M' / c, / U N / c . s o N w b / 7 A B,? u' q'? / i . g q / D' t b r . s N w 6 q / 7 r . N
+20.07 D, N w' / 7 / m o s 3,
+20.08 i b / R a . s m, q / c, g L 6 N y b / x 6 w' N / c . s o N w b / M . j / 7 / t, e N w' / 7 / A C b
+20.09 c, / n 6 / N r / L b L? b / i, z / PARA c . c: s n b? / c . g 3: z / a, o, W 7 j / y, w, r . s N w 6 q
+20.10 7 / t, e? N w' / 7 / y . s w,
+20.11 c, j / c a / PARA / g L 6 N y b / c, 7 V s q r' q / D . m . s N w 6 q / 7: / U m 6
+20.12 c, j / c a / PARA / c 6 N / g L 6 N / y b / c, N 6 N / w, M' r? 6 R / M? . j / 7 D' t b? r . s N w 6 q
+20.13 7 / r . N D, N w' / 7 / y, e q j?
+20.14 c, / y, / a' q w . g N / y o g u, z / PARA c . s n 6 / # N? b N w, y . m b / r . s N w b / 7 / A C, N
+20.15 w'?
+20.16 c, j / A a . q i b? / c 6 N / H, / R m' N c b / c o u' N n' / PARA,? / L 6 q / A S . r . g L, q / PARA
+20.17 H' o, A? / y o 3 b / L o N w' r / D . m, . s N w 6 q / 7 / 3, o? N w, / 7 A C b
+20.18 x b R / a . s m, q / c, / e? o g N / N? b u 6 N / c . s o N w b / M:? 6 / M: . j: / 7: D . m . s N
+20.19 w? 6 q
+20.20 c, / a, m . w b / c . g z / a b / L' E A / PARA s j / L . r, N r . g c b / M' N y . V g y, e? q
+20.21 r . s N w 6 q / 7 3, e N w, / 7 / y, e q
+20.22 PARA / g N w? b / m . A? / M' / R x 6 q / D . m . s N w 6 q / 7 / t, e N w' / 7 / c 6 q
+20.23 c, / F'? N / x . q x b / c, g L, V . g q / PARA / H, / R m' N c b / g L 6 N y b / T b x o
+20.24 u' c b R / c, a' / g U / c i? s N r . g / u, g j / c, / w'? / m' c' / r . / s N w b / 7
+20.25 c? . s z / M' / R x 6 q
+23.01 c, / e o g N / c, N 6 N / w . V g / PARA / x 6 q w' N r' / c, g n o e L' R / s N A u 6
+23.02 A? / C b r . s N w 6 q / 7 D' w 6 A o,
+23.03 c, j / c b w b / A? / M' j c b m' c b / PARA / c b K? c? g / x 6 q w' N r' F' N x 6 y' r .
+23.04 s N w b / 7 r . N D, N w' / 7 t, q / M' R x b q
+23.05 c, / c b? N / F' N r . q x b / c, g / L, V . g / PARA / H, / R m' N c b / g / L 6 N y b r .
+23.06 S? N w b? / 7 A C b / M' / R x 6 q
+23.07 s N / L' / m' A / c, / M' / R w . N / n' R r . g D, / g i 6 R w b
+23.08 G i 6 R w o n' j
+23.09 c, / u b r u . n 6 / c, / g 3 . / V: q: / L' / PARA / c . s n 6 / M, N c, z 7 M' u . 3' s z 7
+23.10 R? / L' u: u . g / 3' s z / H, u, c, u 6 q / c, / a' q: w: j w' y' R 3' s z / c . S o N w b c 6 q
+23.11 M . j / 7 / m o s 3, / i, y 6 q
+23.12 c, j / c a / u'? 6 r u . n 6 / c, / g 3 . / V: . L' / PARA / L 6 q / c a q / H, u, c, u 6 q / M . j
+23.13 7 / D' t b r . s N w 6 q / 7 D' u, N w' / 7 / A C b?
+23.14 c, j / c a / PARA / 7 y' / a, j / L 6 i, z / c, y . N b? M? / e o y' / A w, / c . S o N w b / m 6
+23.15 3, r . s N w 6 q / 7 y, w, N w'
+23.16 c, / s N / W? 7 D, / n' A r, q / PARA / s j / L . r, N / r . g c b / r' N b u' / m 6 3, r . s N
+23.17 w 6 q / 7 m 6 3, N w' / 7 / U m 6
+23.18 c, / H, R m' N c: / L b i, z / i' X n, u 6 / PARA y . / N . q N b / M . j 7 D . m .
+23.19 s N w 6 q / 7 r . N x b
+23.20 c, j / c . C b / i' X n, u 6 / PARA y . / N . q N b / A / g F' N r . q x b / m o K? e?
+23.21 s z / i, u, z / A / g a? 6 N y b / c, / 7 / V s q r' q / t, o? . s N w 6 q / 7 y, w, N w'
+23.22 i 6 A / a . s m, q / c, / g n o q w . N / c, / A / L . 3' u, q / c . S o N w b / M . j
+23.23 PARA / i, u b n b N r' / L, z / c, y' L' M' N r' / i' X n, u 6 / D' t b M . j 7 r . s N w b
+23.24 7 / t, o? N w' / 7 / c 6 q

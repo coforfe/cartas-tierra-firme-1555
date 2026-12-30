@@ -1,0 +1,44 @@
+C01  c, / e o g or / c, or 6 or / w . vv g / go / x 6 q w' or v' / c, g n o e L' Lg / s or ag u 6
+C02  ag? / aH b v . s or w 6 q / 7 D' w 6 ag o,
+C03  c, ) / c b w b / ag? / ol' ) c b m' c b / go / c b K? c? g / x 6 q w' or v' +p' or x 6 y' v .
+C04  s or w b / 7 v . or D, or w' / 7 p, q / ol' Lg x b q
+C05  c, / c b? or / +p' or v . q x b / c, g / L, vv . g / go / H, / Lg m' or c b / g / L 6 or y b v .
+C06  S? or w b? / 7 ag aH b / ol' / Lg x 6 q
+C07  s or / L' / m' ag / c, / ol' / Lg w . or / n' Lg v . g D, / g i 6 Lg w b
+C08  ns i 6 Lg w o n' )
+C09  c, / u b v u . n 6 / c, / g 3 . / vv: q: / L' / go / c . s n 6 / ol, or c, 0 7 ol' u . 3' s 0 7
+C10  Lg? / L' u: u . g / 3' s 0 / H, u, c, u 6 q / c, / a' q: w: ) w' y' Lg 3' s 0 / c . S o or w b c 6 q
+C11  ol . ) / 7 / m o s 3, / i, y 6 q
+C12  c, ) / c a / u'? 6 v u . n 6 / c, / g 3 . / vv: . L' / go / L 6 q / c a q / H, u, c, u 6 q / ol . )
+C13  7 / D' p b v . s or w 6 q / 7 D' u, or w' / 7 / ag aH b?
+C14  c, ) / c a / go / 7 y' / a, ) / L 6 i, 0 / c, y . or b? ol? / e o y' / ag w, / c . S o or w b / m 6
+C15  3, v . s or w 6 q / 7 y, w, or w'
+C16  c, / s or / WW? 7 D, / n' ag v, q / go / s ) / L . v, or / v . g c b / v' or b u' / m 6 3, v . s or
+C17  w 6 q / 7 m 6 3, or w' / 7 / Eg m 6
+C18  c, / H, Lg m' or c: / L b i, 0 / i' xu n, u 6 / go y . / or . q or b / ol . ) 7 D . m .
+C19  s or w 6 q / 7 v . or x b
+C20  c, ) / c . aH b / i' xu n, u 6 / go y . / or . q or b / ag / g +p' or v . q x b / m o K? e?
+C21  s 0 / i, u, 0 / ag / g a? 6 or y b / c, / 7 / vv s q v' q / p, o? . s or w 6 q / 7 y, w, or w'
+C22  i 6 ag / a . s m, q / c, / g n o q w . or / c, / ag / L . 3' u, q / c . S o or w b / ol . )
+C23  go / i, u b n b or v' / L, 0 / c, y' L' ol' or v' / i' xu n, u 6 / D' p b ol . ) 7 v . s or w b
+C24  7 / p, o? or w' / 7 / c 6 q
+
+# nota: no hay notas al margen; los rasgos largos inclinados del margen y de final de renglón (a veces con un punto detrás, C06 y C15) no se han copiado.
+# nota: C02, primer signo: ag con la cola cortada y un borrón con forma de 2 o z debajo; puede ser una corrección o una marca debajo.
+# nota: C03 y C20, K?: trazo que sube desde abajo a la izquierda y acaba en arco abierto arriba a la derecha, cruzado en el centro por otro que baja a la derecha y enlaza con la c o e siguiente (como una k o x alta con gancho). Parece la misma forma en los dos sitios; el signo que sigue parece c en C03 y e en C20.
+# nota: C03, C05 y C20, +p': p larga con gancho grande abajo, asta alta y un punto arriba a la derecha. En C03 y C20 lleva además un trazo a la izquierda que baja desde la punta del asta; en C05 no lo lleva. No se ve un cruce claro del asta.
+# nota: C05, b? tras la c: el lazo cuelga por debajo de la línea, como un 8 pequeño inclinado.
+# nota: C06, b?: la cola de la p larga del renglón de arriba toca el asta.
+# nota: C06, S?: más alta que las otras s, aunque de la misma forma.
+# nota: C10, primer signo: Λ de lazo cerrado con cola larga y recta, tocada por el rasgo del margen; podría no ser Lg.
+# nota: C12, u'?: el punto está muy alto y es más gris que los demás; puede ser una mota.
+# nota: C12, tras vv: hay una rayita a media altura, copiada como punto suelto.
+# nota: C13, b? final: asta con bandera a la izquierda y pie grueso, sin lazo visible.
+# nota: C14, entre b? y ol? hay un rasgo curvo muy tenue, como un paréntesis de cierre; no se ha copiado como signo.
+# nota: C14, ol?: o seguida de un lazo cerrado con rabito, distinta de las demás or de la página.
+# nota: C16, WW?: c seguida de una o casi cerrada.
+# nota: C18, H,: bajo el lazo hay un punto claro y otro muy tenue a su izquierda; podrían ser dos.
+# nota: C21, a?: también podría ser L. C21 y C24, o? tras p,: óvalo con un remate corto arriba a la derecha; podría ser 6.
+# nota: C23, la última s lleva dos puntitos a su izquierda, además del punto suelto que sigue a la v.
+# nota: or y ol sin punto se distinguen mal en esta página; ante «. )» se ha puesto ol y en los demás casos or.
+# nota: la separación con / es aproximada; muchos huecos son intermedios.

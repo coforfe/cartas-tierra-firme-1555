@@ -1,0 +1,52 @@
+Am1  w? b / i' u, q / v . ag g )
+Am2  c b / c, L' n o s WW g D,
+Am3  or? / ol, m, q w, / Lg
+Am4  ol . ) / fi q
+Am5  .? / ag p b q / c . s 0
+Am6  fi q
+A01  L 6 D, / y, / H' / c, c' Lg / g / c 6 or / g ) / 3' u b? / c, a' i' or / D' / or c b / 3 . m . s u, / g D . m 6 / L 6 y: / i 6 c, or 6 q
+A02  y' / a, Lg / i 6 Lg D, / H' / y, / Lg / i 6 or / s 6? / Lg / ol, vv:? / g y o / g y . s or w b?
+A03  L b? D, / y, / u' / ol, m, q w, / Lg / go:? +x? b 3, / s ag? / g / c 6 or / L o 7 q / c, v' Lg 3' e' ) / w' or / i 6 x b / y' a, or 6 q
+A04  L 6 D, / y, / L, / H' / c, c' Lg / i 6 / Lg D, / s q w' / g Lg ol' c' / w, m, or 6 q / S? or w, or c . c b / D, / m 6 3, / ag m'
+A05  g v'
+A06  go / ol' w' / L 6 w' e,? / v' ol' q / 7 / 3 . q w o g u: / u . ag q / c, / v . or D, or w' / 7 / D' p b / u, L . n . ag y 6 q
+A07  c b / or . m,? . c 6 q / 7 / # or v . q x 6 q / D, / i' xu or / g / e or,? c . g q / i 6 Lg / ol' or c' .? c b / c, bo / y,
+A08  u' or / ol, m, q w, Lg / c b? q / ol . ) / fi q / i 6 x b? / ol' q / ag / ol, m 6 q
+A09  go / i' xu / n, / c, ag / 7 / c b? u, q / 7 / ag p' q / i, ag? y 6 m' q / D, / i 6 Lg / ol' or c' c b / c, bo / i' xu or
+A10  g / e or c . g q / 7 / y, / L, q / ol' or c' / c' Lg? y b / x b / WW ag / c 6 q / ol . ) / fi q
+A11  c, / L' q / g 3, u . g q / c, / L 6 q / v . s or w b / 7 / v . or D, or w' / or: i? / ol . ) / i, y 6 q / D, / y 6 or 3,
+A12  m . c 6 q / 7 / x 6 q / w' q c, / ol' / s q p: p, q / 7 / g v' / WW s w 6 q / or 6 or w' u' or / p, q x o
+A13  s or w 6 q / D . m . s or w' q / ol . ) / ol' u' 3, / c . q
+A14  D, / or b / or w' / w 6 c b / v . or D, or w' / 7 / D' p b / x o s or w 6 q / m 6 3, / v . s or w 6 q / c 6 q
+A15  or? . ) / v . or: D: / s or w b / 7 / ag aH, or w' / 7 / m o s 3, / ol' u' 3, / c . q / c, / L 6 q / D' L, q / y, / c, q
+A16  x o s or w' or / Eg or / x o s or w b / m 6 3, or w' / 7 / c 6 q / ol . ) / p, o . s or w' q / 7 / D' w b / Lg? o,
+A17  ol' u' 3, / c . q / D, / y b / us u' or / c, / L' i' Lg w . c' / D, / w 6 ol' u 6 or / c, / L 6? q / c, / i 6 y . a 6 q
+A18  D, / s q / L' / +x . ol, u' / c, q w' / u, L' v . ag or / x? 6 or b / y, / x 6 or w . / s m, / s or / ag p' u,
+A19  L' v . ag or / D, / s or a . g u 6 ol'? / g i' Lg w, / c, / L 6 D, / n' q w' / u 6 or / c, vv ag q / g xu
+A20  D, / D, c' or / D, / y, / u' or / ol, m, q w, / Lg / go / w 6 c' q / L' q / x 6? y' q / y o y b / c . aH' q / v . or
+A21  D, or w' / 7 / p, q / x o s or w 6 q / ag aH b / v . s or w 6 q / 7 / m o s 3, / ol . ) / ag aH b / v . s or w b?
+A22  q / 7 / y, w, or w' / 7 / v . or x b / ol' u' 3, / c . q / i 6 x 6 ol' q / Lg ol, m 6 q / L 6 q / D' L, q / 6:
+A23  S o s / g / i 6 Lg c' c b / s m: ) / x b or y, / c b / c, / L' / H' o . s or c' / D, / L 6 q / c a q / e? o s o, q
+A24  7 / ag S . v . g L, q / L 6 q / i? o c . s y, or / w b / ol' Lg / c, / L 6 D, / 3 . s m, / go bo / s or / L' q
+A25  v . or x b / m' ag q / D, / H' or / g / i 6 Lg w' c b / g / i 6 Lg w o n' ) / 7 / s or / ag p' / m' ag / D, / g
+A26  i 6 Lg w b / +x . ol, u b? / g y' or / L o v' Lg / 7 / c, / L 6 D, / y, / go 3 . s u, / c, / L' / ag p' / m' ag
+A27  D, / c . ag / g ) / p' 3, q / s or / p: p, / w' u . S' / 7 / a, n, ) / D, / y 6 or / c, ) g Lg ol' c' / c, WW? . s
+A28  WW g / S . Lg? ol, / D, / p o Q b / g y o v' Lg / n 6 / x 6 q / ol, / u 6 v u . n o s 0 / s' Lg or: s' or / 7
+A29  D, / w o 3 . s,? y, / or / a o s m' / x o s or w' / 7 / u' o b or / c, / w 6 c b / 7 / y . / y b us u' y,
+
+# nota: Am1-Am4 y Am5-Am6 son dos notas del margen izquierdo, cortadas por el borde de la foto: falta el principio de cada línea. En Am1 y Am3 el primer signo está cortado; en Am5 solo se ve un punto en el borde.
+# nota: A07, el # tras «7 /» es una p larga, de asta recta que baja y se curva a la izquierda, con la panza abierta a la derecha y un punto encima. No veo trazo que cruce el asta; podría ser +p' si el nombre incluye la p larga sin cruzar.
+# nota: A03, «go:»: la o lleva un punto encima y una mancha con rabito debajo; hay otro punto entre g y o, y a su derecha dos puntos en vertical (:). Parece una llamada o un añadido.
+# nota: A03, lo que sigue a «go:» es la f cruzada unida por la base a b; no veo una i separada (podría ser fi b).
+# nota: A12, la primera p («p:») lleva CUATRO puntos, dos encima y dos debajo. La segunda lleva solo uno debajo.
+# nota: A22, el último signo es un 6 (o b corta) con dos puntos debajo.
+# nota: A15, D con dos puntos debajo; la or anterior lleva dos encima. A23, m con dos puntos debajo, uno más débil. A27, p con dos encima. A28 y A11, or con dos encima.
+# nota: A02, «vv:» es una sola curva abierta por arriba (como una u redonda o una v sin rabo), con dos puntos encima. No es igual que las otras vv.
+# nota: A11, tras «or:» hay un trazo corto y grueso inclinado, a la altura de la línea; puede ser i o un separador corto.
+# nota: A07, bajo la or de «e or,» hay una raya gris borrosa; en A12, bajo la primera or de «or 6 or», una mancha más clara que no he copiado como punto.
+# nota: A07, tras c' hay un punto grueso pegado al final de la c. A19, el punto de ol' es pequeño y está muy alto.
+# nota: A08 y A09, la b de «c b q» y «c b u,» es un asta con pie, sin panza visible.
+# nota: A23, «H' o .»: g de lazo cerrado con punto encima y o separada; podría contarse como go'.
+# nota: 6 y b se distinguen por el trazo de arriba (tendido = 6, empinado = b). Los casos intermedios llevan «?».
+# nota: ag y Lg solo se diferencian en el arranque (redondo y bajo = ag, pico alto = Lg); hay formas intermedias, marcadas con «?».
+# nota: or y ol son casi iguales en esta mano. He seguido el uso de la muestra: ol con marca o ante punto y ), or en lo demás.

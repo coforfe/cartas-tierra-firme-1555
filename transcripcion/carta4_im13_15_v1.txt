@@ -1,0 +1,45 @@
+# AGI, INDIFERENTE,737,N.171, carta 4: imagenes 13 y 15 del visor de PARES (la 14 esta apartada). Copia v1, 2026-12-30.
+# Copiada a la vista, conociendo ya la tabla v1: NO es una copia ciega.
+# 13mN = nota al margen izquierdo de la imagen 13. 16.NN = rotulo del dorso (imagen 16), 12.NN = rotulo de la carta 3 (imagen 12).
+# Dudas: 13.03 «m:» acaba en un trazo como una c; 13.08 y 13.12 el tercer signo del apellido es una c o e con rabo y punto;
+# 13.18 «w:» lleva dos puntos y el sentido pide «ta» (contra la regla de los nulos); 13.19 y 13.24 «estan» con un signo como j en lugar de q.
+13.01 L 6 D, / L 6 q / e o s z, q / 7 / A S . r . g L, q / c, / L' / r' y' / c, / L' / x 6 N t' w' r . A N / c, / L' q / e N c . g q / D, / u, y . c, N / s N
+13.02 y, 3 . V g / s N a . g u 6 N / i 6 R? / u, L' r . A N / D, / s u' / M m, q w, R? / PARA / L' q / x 6 y' q / c, / V? o y b / x 6 N w, m . c' q
+13.03 s q / L 6 / y . m: n o e s N w,
+13.04 L' q: q / i' R w . c' q / c, / L 6 q / c, i 6 y . w 6 q / D, / y, / w b M' u 6 N / T, q w' c 6 q / i 6 R? / M' N c' c b
+13.05 c, / VM / 7 / y, / H' N / c, / a 6 j 3, R / A C b / x o s N w 6 q / D' t 6 / r . s N w' q / y, y, N w' / 7 / y . s [w,]
+13.06 M . j / r . s N w b / 7 / A C, N w' / 7 / m o s 3, / M' u' 3, c . q
+13.07 PARA / s j / 3 . y 6 o: s: W s 7 / c, j / i, u o / PARA / s j / c, q i' C b / c, / y o / 3 . g e, / y, e q / x o s N w 6 q
+13.08 PARA / g r' a' R / c, / i' n' R / L' / n, N w, / c, j / g R M' c' / c, / c 6 N / g L 6 N y b / i, e,? 6 N / y, u' N / M,
+13.09 m, q w, R? / c 6 q / M . j / DUC q / i 6 x 6 / M' q / A / M, m 6 q
+13.10 PARA / g r' a' R / c, / i' n' R / L' / n, N w, / c, j / g R M' c' / D, / t' 7 g / F, 7 / e o g N / c, / M, N c . u .
+13.11 C' n' / y, u' N / M, m, q w, R? / D . m . s N w' q / 7 / y, y, N w' / M . j / M' u' 3, c . q
+13.12 PARA / L' q / c 6 z, / m' A q / c, / c 6 N / g L 6 N y b / i, e,? 6 N / D, / s q w' N / S,? m, q r . s N c 6 / y o q
+13.13 x o s N w' q / CR, s M? 6 q / D, / y, u' N / M, m, q w, R? / PARA / i' n' R / L 6 D, / y, / c, 3, / g / U m' o:? q
+13.14 x 6 N V: / A t' q / D' t 6 / x o s N w 6 q / D . m . s N w' q / M . j / M' u' 3, c . q
+13.15 PARA / L' q / D' t 6 / m' A q / c, / M, N c . u . C' n' / L 6 / M . q M b / U N / x o s N w b / D .
+13.16 m . s N w' q / M . j / M' u' 3, c . q
+13.17 PARA / s N a . g R / G / M' L' n' / c, / L 6 / T . M, u 6 / D, / y, / L' o: B u' u, / g / c . s n 6 / r' r' V g / y [.]
+13.18 s? w, / x o s N w 6 q / D . m . s N w: q / M . j / M' u' 3, c . q
+13.19 PARA / i' n' R / L 6 q / y . w o g c 6 q / c, / L' / r' y' / D, / s j? w' N / i 6 R / x o M P . R / 7 / i' n' R / c, j / g E A
+13.20 i' X' / c b / 7 / i u' / s j / w, R r . A / T . M, u 6 / c, q w, / g E A / y, w, / r . s N w' q / 7 / r . N D, N
+13.21 [w' ] / M . j / M' u' 3, c . q
+13.22 PARA / x 6 W s A q / 7 / A t 6 q / n' q w 6 q / c, / L' / r' y' / c, q w, / g E A / y, u' N / M, m, q w, R? / H' q w' / c 6 q
+13.23 M . j / DUC q / i 6 x 6 / M' q / A / M, m 6 q
+13.24 PARA / g r' a' R / c, / c, q i' C' R / s j / g R M' c' / c, j / u . A / c, / L' / P' w' / D, / s j? w' N / i 6 R / x 6 M? T? .
+13.25 R / g j n o m 6 q / a' q w . M, N w 6 q / 7 / A t' q / x 6 y' q / D, / H' N / c, / V: s: 3' R / y, u' N / M,
+13.26 m, q w, R / D' t 6 / M . j / DUC q / i 6 x 6 / M' q / A / M, m 6 q
+13.27 PARA / L' / g R M' c' / c, / y' N w b / c 6 M . N n 6 / D, / H' N / c, / y, R / t, q / m' A q / 7 / c 6 q / i' w' C, q / D, / H' N
+13.28 c, / 7 R / T b 3, e 6: c' q / i 6 R / U N / g E A / 7 / PARA / y 6 x 6 W A q / 7 / a' q w . M, N w 6 q / 3, e N
+13.29 w, / 7 / y . s w, / M . j / DUC q / i 6 x 6 / M' q / A / M, m 6 q
+13m1 s q w' / i' R w . c' / s q / L' / T . M, u'
+13m2 D, / H' N / c, / T b 3, s? R / i 6 R / D, / #? s q
+13m3 PARA / x o M P . M . s N w b / c, / L' / i' n' s?
+13m4 c, / L' q / F 6 N w, u' q / c, / g F . r'
+15.01 g j n b / c . s y, N / g 3 . y b / c, / V A / S, C' / s N / s N / 3' V g c b L . r? / g / 3, e N w, [7]
+15.02 y, e? q / c, / H, B u, u b / c, / D . m . s N w 6 q / 7 / r . N D, N w' / 7 / r . N x b / g E A [q]
+15.03 e o g N / 3' z D, q / c, / M? b L . m'
+16.01 L 6 D, / y, / M' N c b / w 6 M' R / g / L 6 q / A S . r . g L, q / c, / L 6
+16.02 t' s / L' 4 L 6 w' / 7 / PARA / D, / x 6 y' q
+12.01 u, L' r . A N / c, / L 6 D, / t' s / L' / 4 L 6 w' / 7 / c, / L 6 D, / y 6 B [#]
+12.02 y, / H' / T b 3, e c b
