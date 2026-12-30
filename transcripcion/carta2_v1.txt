@@ -1,0 +1,50 @@
+# AGI, INDIFERENTE,737,N.171, carta 2 (imagenes 5 y 6 del visor de PARES). Copia v1, 2026-12-30.
+# Copiada a la vista, conociendo ya la clave publicada de la carta 1 (WAINUT): NO es una copia ciega.
+# Signos: ver analisis/lista_signos.md. "/" separa palabras segun la lectura. "?" detras = dudoso. [ ] = tapado o roto.
+5.01 u, L' r . A N / c, / L 6 q / m' 3 . A q / s N / D, / 3, m . g / s j / A u 6 / 7 / P' w' / c, / VM / s N / D, / 3' / i o s q w b / L 6 D, / c, V [A]
+5.02 3, m . c b / g / s q w' / r' y' / 7 / L 6 q / m' 3 . A q / D, / H' N / g i 6 R w' c b / g / i 6 R w o n' j / 7 / L 6 q / D, / H' q w' / g [n 6]
+5.03 u' / m 6 / H' N / V s n' c b / 7 / L 6 D, / y, / i, R c . A / s N / L' / M' R / D, / s q / w 6 c b / s N / L' / M' m, u' / y . n o [e]
+5.04 s N w,
+5.05 w . s W g / S . R M, / s m, j / m' 3 . A / c, / e o g N / a' w . q w' / T,? a, / D, / s q / 3, m . c b / 3 . s m, N / c, / w . s W g / S . [R]
+5.06 M, / 3, e N w, / 7 / r . N x b / M . j / i, y 6 q / i 6 x b / M' q / A / M, m 6 q / D, / s q w' N / s m, q w'
+5.07 r' y'
+5.08 s N / L' / c . C' / m' A / H' N / 3, m . c b / c b z, / M . j / 7 / y, w, r . s N w 6 q / 7 / w' N w 6 q / i, y 6 [q]
+5.09 w' N a . s N / s q w' N / s m, q w' / r' y' / D, / s q / c, / L 6 q / 3, e N w, / 7 / r . N x 6 / M . j / i, y [6 q]
+5.10 D, / g N w b m . A / x 6 R K b / t 6 Q b / c, / m 6 s 3' / s q i' E g / g / L' / H' a' m'
+5.11 w . s W g / S . R M, / s N / L' / m' A / c, / g L 6 N y b / i, u, z / r? . V A q / D, / s q / 3, m . c' / g / i 6 [R]
+5.12 w o n' j / L' / P' w' / 7 / A u 6 / c, V g / 3 . s m, / c, / w . s W g / S . R M, / 3, e N w, / 7 / r . [N x 6]
+5.13 M . j / i, y 6 q
+5.14 m 6 s 3' / s q i' E g / s N / L' / c . C' / m' A / 3 . s m, N / A t 6 q / c 6 z, / M . j / 7 / t, z . s N w 6 q
+5.15 [i,] y 6 q / D, / s q / s j / x o M P . M . s N w b / g / L 6 q / 3, e N w, / 7 / r . N x 6 / M . j / i, y 6 [q]
+5.16 D, / t 6 Q b / s j / x 6 R K 6 / c, / L' / m 6 s 3' / s q i' E g
+5.17 w . s W g / S . R M, / s N / L' / m' A / c, / y, a' q w . g N / c, / 4 L 6 u, q / D, / s q / 3, m . c' / g / i 6 [R w o]
+5.18 n' j / 3 . s m, N / A t 6 q / 3, e N w, / 7 / r . N x 6 / M . j / i, y 6 q / c, / w . s W g / S . R [M,]
+5.19 w . s W g / S . R M, / s N / L' / m' A / c, / c . s n 6 / c, / L, o:? i, / D, / s q w' N: / s N / i 6 R w o n' j / 3 [. s m,]
+5.20 N / A t 6 q / 3, e N w, / 7 / r . N x 6 / M . j / i, y 6 q / c, / w . s W g / S . R M,
+5.21 w . s W g / S . R M, / s N / L' / m' A / c, / M' R w . N / n' R r . g / D, / s q w' / s N / i 6 R w o [n' j]
+5.22 3 . s m, N / c, / w . s W g / S . R M, / A t 6 q / 3, e N w, / 7 / r . N x 6 / M . j / i, y 6 q
+5.23 c, / M' m, u' / D, / L 6 D, / H' q w' / g n 6 u' / y, / y' a, / D, / s q w' / s N / y' j 3 b / y 6 N / r . s N w [6]
+5.24 7 / r . N D, N w' / M . j / i, y 6 q
+6.01 [L 6] D, / S' j w' / i 6 R / 3, m . R / 7 / y, / H' / i, R c . c b / s q / L 6 / y . n o e s N w,
+6.02 w . s W g / S . R M, / s N / L' / m' A / c, / x 6 q M, / a o 7 t 6 N / D, / y, / i, R c . A / s N / L' / x 6 q w'
+6.03 c, / w' u . S' / 3, m . g N / 3, e N w, / 7 / r . N x 6 / M . j / i, y 6 q / D, / s j / M . q M b / x 6 q
+6.04 M, / a o 7 t 6 N / u, r . a . A / s N / w . s W g / S . R M,
+6.05 H 6 N c o u' q / s N / L' / c . C' / m' A / 3, m . g N / 3, e N w, / 7 / r . N x 6 / M . j / i, y 6 q / D, / y 6 N
+6.06 L 6 q / D, / L' / r' u' 3, L' / c, / H 6 N c o u' q / c, j / g R M' c' / c, / r' u: W s E A / t 6 Q b / g / L'
+6.07 H' a' m'
+6.08 w . s W g / S . R M, / s N / L' / c . C' / H' a' m' / 3, m . g N / A t 6 q / 3, e N w, / 7 / r . N x 6 / M . j / i, y 6 q
+6.09 D, / t' 7 g / c, / w . s W g / S . R M, / L' / m' A / r' i . w' m' / D, / y, / i, R c . A / s m, j / n 6 j
+6.10 S 6 / 7 / s N / L' / M' R / L 6 q / i' X' u 6 N / g / s q w' / m' A / c, / a o 7 t 6 N
+6.11 w . s W g / S . R M, / s N / L' / m' A / c, / i, u 6 / A C b g / c, / t' a o c b / D, / H' q w' / g n 6 u' / m 6 / s q
+6.12 3, m . c' / 3 . s m, N / A t 6 q / 3, e N w, / 7 / r . N x 6 / M . j / i, y 6 q / c, / w . s W g / S . R M,
+6.13 w . s W g / S . R M, / s N / L' / m' A / c, / D: / c . s m: 6: n b / a, R m' j / D, / H' q w' / g n 6 u' / m 6
+6.14 s q / 3, m . c' / 3 . s m, N / c, / w . s W g / S . R M, / A t 6 q / 3, e N w, / 7 / r . N x 6 / M . j / i, y 6 q
+6.15 w . s W g / S . R M, / s N / L' / m' A / c, / D: / c . s n 6 / n' R r . g / D, / H' q w' / g n 6 u' / m 6 / s q / 3, m .
+6.16 c' / 7 / y, / w . s m, / i 6 R / r . s R w b / D, / g W 7 a b / g / y' N / e o g N / A / y' N w b / M:
+6.17 c b M . n 6 / 3 . s m, N / c, / w . s W g / S . R M, / A t 6 q / 3, e N w, / 7 / r . N x 6 / M . j
+6.18 i, y 6 q
+6.19 w . s W g / S . R M, / s N / L' / m' A / c, / e o g N / n' R r . g / D, / y, / i, R c . A / s N / L' / M' R / 3, m . g
+6.20 N / c, / w . s W g / S . R M, / 3, e N w, / 7 / r . N x 6 / M . j / i, y 6 q / D, / y, / i, R c . s u 6 N
+6.21 g V 7
+6.22 D, / s q / S, C' / s N / y, 3 . V g / G / c . s z / c, / H, B u, u b / c, / M . j / 7 / D . m . s N w 6 q / 7 / r . N
+6.23 D, N w' / 7 / r . N x 6 / g E A q

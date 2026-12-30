@@ -1,0 +1,32 @@
+{
+ "ficheros": [
+  "carta2_v1.txt",
+  "carta3_v1.txt"
+ ],
+ "signos": 4340,
+ "sin_copiar": 0,
+ "con_valor": 1.0,
+ "nota": -2.0418504660793224,
+ "cobertura": 0.8353960396039604,
+ "palabras_exactas": 0.7896039603960396,
+ "trozos": 808,
+ "barajadas": {
+  "consonantes": {
+   "nota_max": -3.199662433616252,
+   "nota_media": -3.6983329712596613,
+   "superan": 0,
+   "cobertura_media": 0.08819844127240993,
+   "cobertura_max": 0.24938875305623473
+  },
+  "vocales": {
+   "nota_max": -2.288034929123656,
+   "nota_media": -3.180106936168476,
+   "superan": 0,
+   "cobertura_media": 0.23981848184818488,
+   "cobertura_max": 0.6163366336633663
+  }
+ },
+ "C1": true,
+ "C2": true,
+ "C3": true
+}
