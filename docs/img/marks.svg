@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 230" width="672" height="230" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="The sign c is d; with a dot above, da; with a dot below, de; with two dots, it is not read">
+<rect width="672" height="230" rx="10" fill="#fbf7ee"/>
+<g text-anchor="middle">
+<text x="84" y="100" font-size="64" font-style="italic" fill="#1f3a5f">c</text><text x="84" y="156" font-size="16" fill="#b3541e">no mark</text><text x="84" y="204" font-size="34" fill="#111">d</text>
+<text x="252" y="100" font-size="64" font-style="italic" fill="#1f3a5f">c</text><circle cx="252" cy="46" r="5" fill="#b3541e"/><text x="252" y="156" font-size="16" fill="#b3541e">dot above</text><text x="252" y="204" font-size="34" fill="#111">da</text>
+<text x="420" y="100" font-size="64" font-style="italic" fill="#1f3a5f">c</text><circle cx="420" cy="122" r="5" fill="#b3541e"/><text x="420" y="156" font-size="16" fill="#b3541e">dot below</text><text x="420" y="204" font-size="34" fill="#111">de</text>
+<text x="588" y="100" font-size="64" font-style="italic" fill="#1f3a5f">c</text><circle cx="579" cy="46" r="5" fill="#b3541e"/><circle cx="597" cy="46" r="5" fill="#b3541e"/><text x="588" y="156" font-size="16" fill="#b3541e">two dots</text><text x="588" y="204" font-size="18" fill="#111">not read</text>
+</g></svg>

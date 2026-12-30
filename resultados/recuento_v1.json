@@ -1,0 +1,70 @@
+{
+ "rotulo 1": {
+  "grupos entre espacios": 17,
+  "signos": 56,
+  "valor de WAINUT": 44,
+  "valor hallado aqui (tabla v1)": 12,
+  "con duda de forma": 1
+ },
+ "carta 2": {
+  "grupos entre espacios": 516,
+  "signos": 1549,
+  "valor de WAINUT": 1213,
+  "valor hallado aqui (tabla v1)": 328,
+  "con duda de forma": 3,
+  "anulados": 8
+ },
+ "rotulo 2": {
+  "grupos entre espacios": 14,
+  "signos": 32,
+  "valor de WAINUT": 26,
+  "valor hallado aqui (tabla v1)": 6,
+  "con duda de forma": 1
+ },
+ "carta 3": {
+  "grupos entre espacios": 909,
+  "signos": 2791,
+  "valor de WAINUT": 2201,
+  "valor hallado aqui (tabla v1)": 570,
+  "con duda de forma": 11,
+  "anulados": 20
+ },
+ "carta 4": {
+  "grupos entre espacios": 385,
+  "signos": 1189,
+  "valor de WAINUT": 906,
+  "valor hallado aqui (tabla v1)": 270,
+  "con duda de forma": 24,
+  "anulados": 11,
+  "sin copiar": 2
+ },
+ "carta 5": {
+  "grupos entre espacios": 1703,
+  "signos": 5864,
+  "valor de WAINUT": 4490,
+  "anulados": 76,
+  "valor hallado aqui (tabla v1)": 1277,
+  "valor hallado aqui (tabla v2)": 19,
+  "con duda de forma": 25,
+  "sin copiar": 2
+ },
+ "cartas 4 y 5, paginas apartadas": {
+  "grupos entre espacios": 673,
+  "signos": 2282,
+  "valor de WAINUT": 1720,
+  "valor hallado aqui (tabla v1)": 531,
+  "con duda de forma": 5,
+  "anulados": 24,
+  "valor hallado aqui (tabla v2)": 7
+ },
+ "total": {
+  "grupos entre espacios": 4217,
+  "signos": 13763,
+  "valor de WAINUT": 10600,
+  "valor hallado aqui (tabla v1)": 2994,
+  "con duda de forma": 70,
+  "anulados": 139,
+  "sin copiar": 4,
+  "valor hallado aqui (tabla v2)": 26
+ }
+}

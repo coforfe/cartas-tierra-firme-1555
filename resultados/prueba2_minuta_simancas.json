@@ -1,0 +1,19 @@
+{
+ "letras": {
+  "lectura": 3263,
+  "claro": 3323
+ },
+ "parecido": 0.9753,
+ "parecido sin el salto del secretario (9.04)": 0.9936,
+ "barajadas, consonantes": {
+  "max": 0.6038,
+  "media": 0.4199,
+  "iguales o mejores": 0
+ },
+ "barajadas, vocales": {
+  "max": 0.8977,
+  "media": 0.6591,
+  "iguales o mejores": 0
+ },
+ "diferencias (lectura | claro)": 17
+}
