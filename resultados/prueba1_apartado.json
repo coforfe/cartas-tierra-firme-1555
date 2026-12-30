@@ -1,0 +1,31 @@
+{
+ "ficheros": [
+  "apartado_lector_v1.txt"
+ ],
+ "signos": 2288,
+ "sin_copiar": 2,
+ "con_valor": 1.0,
+ "nota": -2.3119450915270385,
+ "cobertura": 0.5691056910569106,
+ "palabras_exactas": 0.4254742547425474,
+ "trozos": 369,
+ "barajadas": {
+  "consonantes": {
+   "nota_max": -3.0678859024300418,
+   "nota_media": -3.6750286787779816,
+   "superan": 0,
+   "cobertura_media": 0.11921647306811844,
+   "cobertura_max": 0.22691292875989447
+  },
+  "vocales": {
+   "nota_max": -2.5072137591242587,
+   "nota_media": -3.140436526961168,
+   "superan": 0,
+   "cobertura_media": 0.246955736224029,
+   "cobertura_max": 0.45528455284552843
+  }
+ },
+ "C1": true,
+ "C2": true,
+ "C3": true
+}
