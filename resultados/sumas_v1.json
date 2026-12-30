@@ -1,0 +1,30 @@
+{
+ "carta 4": {
+  "suma de las partidas del texto": 47402189,
+  "con las dos notas al margen": 54902189,
+  "total que da el texto (14.14-14.15)": 54902189,
+  "se descuentan (14.16)": 1092314,
+  "queda, segun el texto (14.20-14.22)": 53809875
+ },
+ "carta 5, pesos": {
+  "por imagen": {
+   "17": 13904,
+   "18": 17484,
+   "19": 13837,
+   "20": 7680,
+   "21": 7062,
+   "22": 10292,
+   "23": 13229,
+   "24": 10540
+  },
+  "partidas": 94,
+  "suma": 94028,
+  "total que da el texto (24.25)": 94248,
+  "diferencia": 220
+ },
+ "carta 5, marcos de plata": {
+  "suma": 1543,
+  "total que da el texto (24.27)": 1553,
+  "diferencia": 10
+ }
+}

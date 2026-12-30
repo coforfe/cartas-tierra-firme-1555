@@ -18,11 +18,13 @@ def signo(t, T, W, marcas={"'": "a", ",": "e", "": ""}, exc={"c:": "da"}):
     if b in W: return W[b][0]
     if b not in T: return "·"
     return T[b][0] + marcas[k]
-def palabra(p, T, W):
+def palabra(p, T, W, solo_ante_R=False):
     toks = [t for t in p.split() if t.strip("[]?")]
     limpio = [re.sub(r"[\[\]?]", "", t) for t in toks]
     if limpio == ["c", "a"]: return "dicho"
     if limpio == ["c", "a", "q"]: return "dichos"
+    if solo_ante_R:  # tabla v2: "c:" lee «da» solo delante de R; en cualquier otro sitio es un signo anulado
+        return "".join("" if limpio[k] == "c:" and limpio[k + 1:k + 2] != ["R"] else signo(t, T, W) for k, t in enumerate(toks))
     return "".join(signo(t, T, W) for t in toks)
 def lineas(f):
     for l in open(f, encoding="utf8"):
@@ -32,4 +34,4 @@ def lineas(f):
 if __name__ == "__main__":
     M = tabla(sys.argv[2] if len(sys.argv) > 2 else "tabla_v1")
     for n, ps in lineas(sys.argv[1]):
-        print(n, " ".join(palabra(p, M.TABLA, M.PALABRAS) for p in ps))
+        print(n, " ".join(palabra(p, M.TABLA, M.PALABRAS, getattr(M, "SOLO_ANTE_R", False)) for p in ps))

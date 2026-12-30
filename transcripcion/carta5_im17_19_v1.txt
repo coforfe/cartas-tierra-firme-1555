@@ -1,0 +1,84 @@
+# AGI, INDIFERENTE,737,N.171, carta 5: imagenes 17, 18 y 19 del visor de PARES. Copia v1, 2026-12-30.
+# Copiada a la vista, conociendo ya la tabla v1: NO es una copia ciega.
+# Nombres nuevos (no estan en la tabla v1): J = epsilon con rabo; DR = r y u juntas tras vocal; Y = trazo alto unido a una v.
+# La mano de 17-18 es mas limpia; la 19 parece la de las cartas 2 a 4 (inferido).
+17.01 u, L' r . A N / c, / L' q / i' R w . c' q / c, / i: i' R w . x o L' u, q / 7 / i' y' e, u b q / D, / 3 . m . s u b N / c, / L' q / e N c . g q / s N / L'
+17.02 4 L b w' / D, / x b M, N x b / g / V s n' R / c, / V g q / s N / y, 3 . V g / i b R / s j / M, q / c, / s m, u b / c, / M . V / 7 / D . m . s N w b q / 7
+17.03 r . N D, N w' / 7 / r . N x b / g E A q / c, / D, / 3 . m b / i: i b R / r' i . w' N / x b q M, / u b DR . n, z / S' R S' N / L: o:
+17.04 s N / L' / m' A / c, / e o g N / a' U w . q w' / i: u:
+17.05 T, 3, / L: o:
+17.06 c, / e o g N / H, R m' N c, z / c, / u, a b V s c b / i b R / a . s m, q / c, / g N w b m . A / c, / y b w, L b / c . S o N w b
+17.07 M . V / 7 / A C b / r . s N w b q / 7 / y, y, N w' / i, y b q
+17.08 c, / H, R m' N c b / c, / L o D, / PARA / L o 7 q / c . g z / 7 / r' w' L . m' / c . g z / c b z / . s N w b q / 7 / r . N D, N w'
+17.09 i b R / a . s m, q / c, / g L b N y b / c, / M . u o s m' / c . S o N w b / y, w, z . s N w b q / 7 / m b 3, N w'
+17.10 i b R / a . s m, q / c, / y, a' q w . g N / g j 3' u, z / c . S o N w b / #: #: b: t, z . s N w b q / 7 / y, w, N w' / 7 / A C b
+17.11 i b R / a . s m, q / c, / g N w b m . A / c, / g u' N c' / c . S o N w b / A C b z . s N w b q / 7 / 3, 7 N w, / 7 / r . N x b
+17.12 s N / L' / m' A / c, / g N w b m . A / x b R x b
+17.13 i: u: PARA / g L b N y b / c, / y b w b / 3, z . m b / c, j / g j M, N DR' j / r . s N w b / 7 / r . N D, N w' / N: u: 3: c: . q: / M' R x b q
+17.14 c, / g L b N y b / u b DR . n, z / PARA / c . s n b / M' C b N / y, y, N w' / 7 / c b q / M' R x b q
+17.15 s N / L' / m' A / c, / y, a' q w . g N / c, / 4 L b u, q
+17.16 D, / g i b R w b / g / i b R w o n' j
+17.17 c, / F' N r . q x b / y' N C, z / c, / M, c . m' / i' y' e, u b / s N / m b N B u, / c, / c b N / F' N r . q x b / c, / L'
+17.18 x o s a' / 7 / g / y o / u . s q n b / PARA / c' R / g / c b N / s q w, 3' N / c, / 3 . V g / CR, 7 3: z,? q / 7 / e o g N / c, / N: M, c . m'
+17.19 c, / 3 . V g 3 . r, N r . A / 3, z . m b q / c, J, u, z / s N / A u b / c, / D . L' w, q / r . N x b / M . V / 7 / m o s 3: 3, r . s N
+17.20 w b q / 7 / r . N D, N w' / i, y b q
+17.21 c, j / c . C b / F' N r . q x b / y' N C, z / s N / m b N B u, / c, / c b E g / L' A m b R / c, / g j a b u' c b / PARA
+17.22 s j / c . C b / c b N / s q w' 3' N / c, / 3 . V g / CR, 7 z,? q / 7 / A t b q / s N / A u b / c, / D . L' w, q / y, 7 q r . s N
+17.23 w b q / 7 / t, q / i, y b q
+17.24 c, j / c . C b / F' N r . q x b / y' N C, z / s N / m b N B u, / c, / c b N / F' N r . q x b / c, / i, u' j w' / PARA / s j
+17.25 c . C b / c b N / s q w, 3' N / c, / 3 . V g / CR, 7 z,? q / 7 / e o g N / c, / M, c . m' / c, / 3 . V g 3 . r, N r . A / s N
+17.26 A u b / t, q / M . V / 7 / y . s w, / i, y b q
+17.27 c, j / c . C b / F' N r . q x b / y' N C, z / s N / m b N B u, / c, / M' R w . N / c . g z / 7 / F' N r . q x b / c . g z
+17.28 PARA / c' R / g / e o g N / c, / M, c . m' / c, / 3 . V g 3 . r, N r . A / c b z . s N w b q / y / D' u, N w' / 7 / U N / i, y b q
+18.01 c, j / c . C b / F' N r . q x b / y' N C, z / PARA / y . M . q M b / c, / s N x b M . s N c' / r . s N w b
+18.02 PARA / e o g N / c, / r' z, u, q / i' y' e, u b / PARA / y . M . q M b / s N / A u b / M . V / 7 / y, w, r . s N w b q / i, y b q
+18.03 j: c, j / w' y b u, u b / c b N / F' N r . q x b / c, / g L, V . g / i' y' e, u b / t, r . s N w b q / 7 / D' u, N w' / M' R x b q
+18.04 s N / L' / m' A / c, / c . s n b / c, / L, i, / D,
+18.05 g i b R w b / g / i b R w o n' j
+18.06 c, / u b DR . n b / c, / g 3 . L' / PARA / c . s n b / M, N c, z: z / 7 / M' u . g / 3' s z / y o / M o n, R / 7 / 7 L' u . g / 3' s z / H, u,
+18.07 c, u b q / c, / a' j w' y' R / a' s z / c . S o N w b / c b q / M . V / 7 / c b z . s N w b q / 7 / 3, 7 N w, / 7 / c b q / i, y b q
+18.08 j: c, j / c . C b / u b DR . n b / c, / g 3 . L' / PARA / 7 y' a, j / L b i, z / y o s GR' / c, / y . M b N / e o y' R L: w'? / c . S o N w b
+18.09 M . V / 7 / D . #: m . s N w b q / 7 / 3, 7 N w, / 7 / t, q / i, y b q
+18.10 c, / g L b N y b / r' m b / PARA / L b q / H, u, c, u b q / c, / g n o q w . N / c, / A L . 3' u, q / c . S o N w b / M . V
+18.11 i b R / a . s m, q / c, / r' w' L . m' / c, / 3' j c . 3 . s j y b / c . S o N w' / m o s 3, r . s N w b q / 7 / c . s z / i, y b q
+18.12 i b R / a . s m, q / c, / e o g N / c . s z / r' 3' V s u b / c . S o N w b / D' t b r . s N w b q / 7 / c . s z / 7 / A C b
+18.13 i, y b q
+18.14 i b R / a . s m, q / c, / i, DR b / c, / g R a' V A / c . S o N w b / c b 3: r . s N w b q / 7 / D . N z, / i, y b q
+18.15 i b R / a . s m, q / c, / g N w b m . A / c, / y b w, L b / c . S o N w b / M . V / 7 / y, 7 q r . s N w b q / 7 / 3, 7 N w,
+18.16 7 / U N / i, y b q
+18.17 c, / M' R w . N / u o 7 z / c, / M' R C, m' / PARA / s j / L . r: r, N r . g c b / c, / L' / a' W? s u'? / 7 / s j / L . r, N r . g c b / g j
+18.18 3' u, z / 7 / i, u b / n' R r . g / c, / J, u, z / c b q / M . V / 7 / D' t b r . s N w b q / 7 / D' u, N w' / 7 / m o s 3, / i, y b q
+18.19 i b R / a . s m, q / c, / e o g N / c, / A r' E g / c . S o N w b / M . V / 7 / m o s 3, r . s N w b q / 7 / A C, N w' / 7
+18.20 t, q
+18.21 i b R / a . s m, q / c, / r . s R w b q / #: c . S o N w b q / c, j / i, u o / M . V / 7 / t, z . s N w b q / 7 / y, 7 q
+18.22 i b R / a . s m, q / c, / r . s R w b q / c . S o N w b q / c b z . s N w b y: / 7 / y, w, N w' / 7 / A C b
+18.23 i b R / a . s m, q / c, / H, R m' N / i, u, z / c, / x b R c b 3' / c . S o N w b / y, w, z . s N #: w b q / 7 / 3, 7 N w, / 7
+18.24 y . s w,
+18.25 c, / g L b N y b / c, / r' K' V g / PARA / F' N r . q x b / L b M, L . N / A / i b L b / r, N w o u . A N / M . V #: / 7
+18.26 t, 7 N w' / 7 / c b q
+19.01 PARA / i, u b / n b N r' L, z / c, / y' L' M' N r' / i' X g n, u b / t, q / M . j / 7 / m b 3, r . s N w b q
+19.02 m b 3, N w' / 7 / c b q
+19.03 PARA / s j / c . C b / 7 / s N / y o / g o y, N r . g / g / n' q i' R / c, / y' L' M' N r' / A / n' q i'
+19.04 R / c, / D . N w' m' / c o s n: E g q / c b q / M . j / 7 / D' w b R z,
+19.05 i b R / a . s m, q / c, / e o g N / c . g z / g j a' m . R? / c . S o N w b / t, z . s N w b q / 7
+19.06 m b 3, N w' / 7 / t, q
+19.07 i b R / a . s m, q / c, / H, R m' N c b / c, / M? o x? o s #? / c . S o N w b / r . s N w b / 7 / t, e N
+19.08 w' / 7 / m o s 3,
+19.09 c, / n b N r' L b / c, / i' j M' / PARA / e o g N / c, / i' j M' / D' t b r . s N w b q
+19.10 c, / n b N r' L b / L b i, z / PARA / c . s n b / c, / 7 V s q r' q / r . s N w b / 7 / y, y, N w' / 7
+19.11 y, e q
+19.12 c, j / c a / PARA / c . s n b / c, / 7 V s q r' q / c b z . s N w b q / 7 / 3, e N w: w, / 7 / y, e q
+19.13 c, j / c . C b / PARA / c . s n b / c . g z / a, z, W 7 j / t, z . s N w b q / 7 / c b q
+19.14 c, j / c . C b / PARA / u b DR . n b / c, / 7 V s q r' q / r . s N w b / 7 / #: 3, e N w, / 7 / c b [q]
+19.15 c, j / c a / n b N r' L b / L b i, z / PARA / g L b N y b / c, / 7 V s q r' q / D' t b r . s N w [b q]
+19.16 7 / A C, N w'
+19.17 c, j / c a / PARA / g L b N y b / c, / 7 V s q r' q / 7 / u o 7 / c . g o: z / c, / m: n . B u' L, A N
+19.18 M . j / 7 / D' t b r . s N w b q / 7 / 3, e N w, / 7 / m o s 3,
+19.19 c, j / c a / PARA / s j / L . r, N r . g c b / n b N r' L b / L b i, z / c, / 3' R n' q / M . j / 7 / t, z .
+19.20 s N w b q
+19.21 PARA / H, R m' N c b / 3, R c o n b / c, / H, m' A / c b z . s N w b q / 7 / y, w, N w' / 7 / A C b
+19.22 i b R / a . s m, q / c, / F' N r . q x b / c, / m' 3' / c . S o N w b / M . j / 7 / D' t b r . s N
+19.23 w b q / 7 / m b 3, N w'
+19.24 c, / g N w b m . A / e o g m, q / PARA / g N w b m . A / c, / n . B u' L, A N / 7 / c . s n b
+19.25 c, / 7 V s q r' q / m b 3, r . s N w b q / 7 / y, w, N w' / 7 / t, q
+19.26 c, / u o 7 z / c, / y, n o u' / PARA / n . m, y' / n o e V s N / r . s N w b / 7 / t, e N w' / 7 / t, q
