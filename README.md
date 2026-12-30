@@ -9,7 +9,8 @@
 > - **The key is not all ours.** WAINUT began it from letter 1. Here one rule is corrected and the missing signs are added.
 > - **It has been checked against a text of the time.** After reading the letters we found almost all of letter 3 in clear in Simancas: 97.5 %
 >   of the letters agree, and 99.4 % leaving out a line that the scribe skipped.
-> - We have found no earlier reading of letters 2, 4 and 5 ([limits](#limits)). **Still needed:** review by an expert.
+> - We have found no earlier reading of letters 2, 4 and 5 ([limits](#limits)).
+> - Notice in Cyphersolver: [5486](https://github.com/dbourdeau/cyphersolver/issues/5486). **Still needed:** review by an expert.
 
 **Go to:** [Context and people](#historical-context-and-people) · [What they say](#what-they-say-in-spanish-and-in-english) · [The key and the system](#the-key-and-the-cipher-system) · [Tests](#all-the-tests-in-order) · [Limits](#limits) · [Reproduce it](#how-to-reproduce-it)
 

@@ -9,7 +9,8 @@
 > - **La clave no es toda nuestra.** La empezó WAINUT con la carta 1. Aquí se corrige una regla y se añaden los signos que faltaban.
 > - **Está comprobada con un texto de la época.** Después de leerlas encontramos en Simancas, en claro, casi toda la carta 3: coincide en el
 >   97,5 % de las letras, y en el 99,4 % sin contar una línea que se saltó el secretario.
-> - De las cartas 2, 4 y 5 no hemos encontrado ninguna lectura anterior ([límites](#límites)). **Falta** que lo revise una persona experta.
+> - De las cartas 2, 4 y 5 no hemos encontrado ninguna lectura anterior ([límites](#límites)).
+> - Aviso en Cyphersolver: [5486](https://github.com/dbourdeau/cyphersolver/issues/5486). **Falta** que lo revise una persona experta.
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Reproducirlo](#cómo-reproducirlo)
 
